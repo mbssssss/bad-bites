@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GVVpraFNkV2RNV1d4Uk9GbFVjVlpoWDNkYVFrRRAB",
+      "restaurant": "Isabel Mayfair",
+      "area": "The Galleria, Al Maryah Island",
+      "city": "Abu Dhabi",
+      "rating": 3,
+      "headline": "Diner says all wines at Isabel Mayfair were bad",
+      "topic": "food",
+      "text": "All Wines is bad sorry 🥲",
+      "author": "Naser Alsuwaidi",
+      "postedAt": "2026-11-29T16:35:02.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GVVpraFNkV2RNV1d4Uk9GbFVjVlpoWDNkYVFrRRAB!2m1!1s0x0:0xbdd54c493df75c7d!3m1!1s2@1:CAIQACodChtycF9oOnFUZkhSdWdMWWxROFlUcVZhX3daQkE%7C%7C?hl=en-GB",
+      "foundAt": "2026-11-29T19:30:29.535Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21OWVZXdDRWa3QxU0djdGVGbDBibE5LZVVONk9FRRAB",
+      "restaurant": "Rascal's Deli",
+      "area": "Al Qana",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner disappointed by below-average quality and presentation at Rascal's Deli",
+      "topic": "food",
+      "text": "خاب توقعي الصراحة الجودة والتقديم اقل من عادي.",
+      "author": "Ahmed Al Mazrouei",
+      "postedAt": "2026-11-29T12:40:39.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OWVZXdDRWa3QxU0djdGVGbDBibE5LZVVONk9FRRAB!2m1!1s0x0:0x3b26e66b623f90f9!3m1!1s2@1:CAIQACodChtycF9oOmNYVWt4Vkt1SGcteFl0blNKeUN6OEE%7C%7C?hl=en-GB",
+      "foundAt": "2026-11-29T19:30:29.535Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2psWVNXUjNPVGxmU2pCM2VVRkdNMmgzTWkxM1ZHYxAB",
       "restaurant": "Rowley's",
       "area": "Yas Bay Waterfront, Yas Island",
@@ -813,5 +841,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-11-29T11:28:51.122Z"
+  "updatedAt": "2026-11-29T19:30:29.535Z"
 }
