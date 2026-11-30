@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wd1UzZGljV3AyYzNsbFpYVnBVWE50T1hGYWFsRRAB",
+      "restaurant": "L'ETO",
+      "area": "The Galleria, Al Maryah Island",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "Diner calls L'ETO staff condescending and signature dishes mediocre",
+      "topic": "service",
+      "text": "If one enjoys being chastised by obnoxious and pompous staff whilst eating food which is the definition of mediocrity; then go right ahead. However, for those of you who don’t enjoy such experiences I’d recommend avoiding.\n\nFrom the outset, the entire experience from the service aspect was extremely condescending. I was told what I could or couldn’t do within the restaurant setting. At first I thought this behaviour was specific to me, but then I also noticed this at neighbouring tables who asked reasonable questions to the wait staff who reacted to them as if they had attempted to murder their family. The whole setting has an incredibly unpleasant undercurrent which makes for a terrible dining setting. When the food finally arrives their signature dishes are middling at best, yet presented to the table as if the chef has just discovered fire. They also weren’t too interested in feedback.\n\nAlas, I won’t be returning and would recommend people to avoid the restaurant in general. It’s a shame as the previous establishment was a lovely restaurant which catered for almost anyone with a varied menu. Now they’re aiming for fine dining and failing especially with better competition in such close proximity.",
+      "author": "James Webb",
+      "postedAt": "2026-11-30T06:53:06.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Wd1UzZGljV3AyYzNsbFpYVnBVWE50T1hGYWFsRRAB!2m1!1s0x0:0x93f0793ade41ae45!3m1!1s2@1:CAIQACodChtycF9oOnVwU3dicWp2c3llZXVpUXNtOXFaalE%7C%7C?hl=en-GB",
+      "foundAt": "2026-11-30T11:02:05.093Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25GVVpraFNkV2RNV1d4Uk9GbFVjVlpoWDNkYVFrRRAB",
       "restaurant": "Isabel Mayfair",
       "area": "The Galleria, Al Maryah Island",
@@ -841,5 +855,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-11-30T01:47:38.296Z"
+  "updatedAt": "2026-11-30T11:02:05.093Z"
 }
