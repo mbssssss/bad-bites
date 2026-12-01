@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1Q2RFRk1XbVJZTFRGcFduaHBXVTV2WWtnelltYxAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner says warm salad, fishy dressing and underdone steak spoiled visit",
+      "topic": "food",
+      "text": "⭐⭐ Great view, but the food missed the mark\n\nI really wanted to love Rowleys. The outdoor seating is lovely, and it's a great spot to sit on a nice Abu Dhabi evening. Sadly, the food didn't live up to the view.\n\nThe salad came out warm and a bit tired, like it had been waiting for me longer than I'd waited for it. The Caesar dressing had a strong fishy note (anchovies, I'm guessing), and not in a good way.\n\nThe steak is served medium on their recommendation, but it wasn't for me. Most bites were either too fatty or too soft and underdone for my liking. Unlimited fries sound like a dream, but I'd honestly trade them for less food with more flavour. Paying an extra 10 AED on the fries to make things tasty felt like a step too far.\n\nThe cherry on top was a very enthusiastic little dog on a nearby table. It yapped through most of our meal and gave its own running review of the evening. Maybe it had tried the salad too. 🐶\n\nFriendly staff, beautiful setting, and the concept may work for some people. For me, it was a one-time visit.",
+      "author": "Kacy Morgan",
+      "postedAt": "2026-11-30T15:33:39.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1Q2RFRk1XbVJZTFRGcFduaHBXVTV2WWtnelltYxAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOk5CdEFMWmRYLTFpWnhpWU5vYkgzYmc%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-01T00:14:13.012Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25Wd1UzZGljV3AyYzNsbFpYVnBVWE50T1hGYWFsRRAB",
       "restaurant": "L'ETO",
       "area": "The Galleria, Al Maryah Island",
@@ -855,5 +869,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-11-30T11:02:05.093Z"
+  "updatedAt": "2026-12-01T00:14:13.012Z"
 }
