@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21sNExVMUZSR1Z5ZURWRGQzbERNbmR2TjJnelFYYxAB",
+      "restaurant": "Flave by Chef Wali",
+      "area": "Eastern Mangroves, Al Kheeran",
+      "city": "Abu Dhabi",
+      "rating": 3,
+      "headline": "Diner says waiters don't know menu, burger lacks flavor",
+      "topic": "service",
+      "text": "The fryer is not working so there is no French fries and no mozzarella sticks. There is no soft drinks like cola. The available soft drinks two types both zero and light only. The burger is average. It is not allowed to bring your preferred soft drinks from the neighbor restaurant",
+      "author": "Meera Aladawi",
+      "postedAt": "2026-12-02T12:32:44.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sNExVMUZSR1Z5ZURWRGQzbERNbmR2TjJnelFYYxAB!2m1!1s0x0:0x76e7d678aa586c2e!3m1!1s2@1:CAIQACodChtycF9oOml4LU1FRGVyeDVDd3lDMndvN2gzQXc%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-02T14:00:36.335Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21wNU4yZFJhRlZzYjNadU1ucHJhRVJHY2xndE0yYxAB",
+      "restaurant": "Solenn",
+      "area": "The Arcades, Al Mushrif",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "Guest says staff ignored her for 20 minutes at entrance",
+      "topic": "service",
+      "text": "Went there kept waiting for a long time the told me they will go get the waiting list to take my name and number kept standing there for 20 min and was ignored by the staff and they went to talk to other people very rude not a nice place.",
+      "author": "Mohamed Mohy (DR)",
+      "postedAt": "2026-12-02T07:48:01.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wNU4yZFJhRlZzYjNadU1ucHJhRVJHY2xndE0yYxAB!2m1!1s0x0:0x22303de00de1bcd3!3m1!1s2@1:CAIQACodChtycF9oOmp5N2dRaFVsb3ZuMnpraERGclgtM2c%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-02T14:00:36.335Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21ab1JVWlpkVTk2YjBkc0xYZG1kRmxKY2t0SmQyYxAB",
+      "restaurant": "Art of Dum",
+      "area": "Reem Mall, Al Reem Island",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "One-star rating despite review praising waiter Clinton's service",
+      "topic": "other",
+      "text": "I had a wonderful experience, especially thanks to Clinton. He was extremely polite, respectful, friendly, and professional. His exceptional service and warm attitude made our dining experience even more enjoyable. He truly deserves recognition for his outstanding hospitality and dedication to customer satisfaction.\n\nThank you, Clinton, for the excellent service. I would definitely recommend this restaurant and look forward to visiting again!",
+      "author": "Nona Alneyadi",
+      "postedAt": "2026-12-01T17:03:34.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ab1JVWlpkVTk2YjBkc0xYZG1kRmxKY2t0SmQyYxAB!2m1!1s0x0:0x2a2770fe3ef7d91d!3m1!1s2@1:CAIQACodChtycF9oOmZoRUZZdU96b0dsLXdmdFlJcktJd2c%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-02T14:00:36.335Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOU1ducDNNelJ2TFZWSFZsRkxkR2t5WmpGSlIwRRAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 3,
+      "headline": "Diner cites long waitlist, cramped tables and improperly cooked steak",
+      "topic": "wait",
+      "text": "Usually too crowded and waiting list takes a super long time. I do like the location and the place itself, but the tables are very close to each other. The food was okay. I think the steak wasn’t properly cooked to my liking. Unlimited fries offer is great though and it is delicious.",
+      "author": "Eissa Bamatraf",
+      "postedAt": "2026-12-01T16:50:49.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOU1ducDNNelJ2TFZWSFZsRkxkR2t5WmpGSlIwRRAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOkNSWnp3MzRvLVVHVlFLdGkyZjFJR0E%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-02T14:00:36.335Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT214M1p6TkljMTgyUVU5MVJIbEVWSE42V21ablRrRRAB",
+      "restaurant": "Flave by Chef Wali",
+      "area": "Eastern Mangroves, Al Kheeran",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Broken fryer leaves diner without fries; outside drinks not allowed",
+      "topic": "food",
+      "text": "The waiters  need to know what's on the menu and what's meals contains\n\nIn my opinion  the burger needs more flavor  and  better touch to meet the expectations",
+      "author": "Jasim Nazwani",
+      "postedAt": "2026-12-01T16:44:23.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214M1p6TkljMTgyUVU5MVJIbEVWSE42V21ablRrRRAB!2m1!1s0x0:0x76e7d678aa586c2e!3m1!1s2@1:CAIQACodChtycF9oOmx3ZzNIc182QU91RHlEVHN6WmZnTkE%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-02T14:00:36.335Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1Q2RFRk1XbVJZTFRGcFduaHBXVTV2WWtnelltYxAB",
       "restaurant": "Rowley's",
       "area": "Yas Bay Waterfront, Yas Island",
@@ -869,5 +939,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-01T16:25:34.427Z"
+  "updatedAt": "2026-12-02T14:00:36.335Z"
 }
