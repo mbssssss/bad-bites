@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25seWJHZHZVSEJZVGxGVk0zSkRNbWx0UjNabmQwRRAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "Diner says fatty, undercooked meat caused upset stomachs",
+      "topic": "food",
+      "text": "Meat was full of fat and not well cooked which caused us upset stomach later on.",
+      "author": "Lujain Shaheen",
+      "postedAt": "2026-12-04T06:47:27.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25seWJHZHZVSEJZVGxGVk0zSkRNbWx0UjNabmQwRRAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOnlybGdvUHBYTlFVM3JDMmltR3Znd0E%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-04T09:06:07.242Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25CWVRFNTBTRlZFUlZOVmVVUjZhRzR3TkRoeWRGRRAB",
       "restaurant": "Marcella",
       "area": "Yas Bay",
@@ -1065,5 +1079,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-03T16:46:03.408Z"
+  "updatedAt": "2026-12-04T09:06:07.242Z"
 }
