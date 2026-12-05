@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Sc2F6RTJkM1ZET1RORE1UWnJNVWN3ZG1kT2RrRRAB",
+      "restaurant": "Berenjak",
+      "area": "The House, Al Bateen",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "Diner says food disappointed, staff unwelcoming in empty restaurant",
+      "topic": "service",
+      "text": "If I could select less than a star I would’ve undoubtedly. The food doesn’t meet the expectations at all. Also, the staff were not welcoming at all. Nevertheless, upon entering they asked whether we have reservations or not confirming that it’s based on reservations only while the restaurant being empty 🙁.",
+      "author": "Mohammed Almazrouei",
+      "postedAt": "2026-12-04T20:02:40.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Sc2F6RTJkM1ZET1RORE1UWnJNVWN3ZG1kT2RrRRAB!2m1!1s0x0:0x81cd9a34f4a6ade4!3m1!1s2@1:CAIQACodChtycF9oOnRsazE2d3VDOTNDMTZrMUcwdmdOdkE%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T01:11:36.828Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCTWVXTnpUVzlPY0Mxd1JsRkJiVVUwVkdkWVNuYxAB",
+      "restaurant": "'Za 'Za",
+      "area": "Al Qana",
+      "city": "Abu Dhabi",
+      "rating": 1,
+      "headline": "Diner waits over 15 minutes for leftover slice to be packed",
+      "topic": "wait",
+      "text": "Not the best service; asked for a slice leftover to be put for takeaway waiting for 15+ mins as i’m writing this review.",
+      "author": "Asd",
+      "postedAt": "2026-12-04T19:40:01.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCTWVXTnpUVzlPY0Mxd1JsRkJiVVUwVkdkWVNuYxAB!2m1!1s0x0:0x8eb3fe20bcb946ac!3m1!1s2@1:CAIQACodChtycF9oOjBMeWNzTW9OcC1wRlFBbUU0VGdYSnc%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T01:11:36.828Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21NeVluTmFaa0pCUTNwZmJXNTJXR1JJVUVsb1kyYxAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner ignored after five order requests, then order arrived wrong",
+      "topic": "service",
+      "text": "Service was very bad we sat down the table had no pencils or  qr code  the table wasn’t ready we ask 5 times we want to order they kept going way after telling multiple worker we are ready to order they still didn’t come after we ordered they got out order wrong it’s not what I wanted honestly too expensive for a service like this but the streak is overall not thattttt bad but please pay attention to ur service",
+      "author": "s",
+      "postedAt": "2026-12-04T18:57:17.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21NeVluTmFaa0pCUTNwZmJXNTJXR1JJVUVsb1kyYxAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOmMyYnNaZkJBQ3pfbW52WGRIUEloY2c%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T01:11:36.828Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGUVIxbDNTVlZsVld0T1owVnhMWFE1UzJVNU4wRRAB",
       "restaurant": "Rowley's",
       "area": "Yas Bay Waterfront, Yas Island",
@@ -1093,5 +1135,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-04T18:14:52.214Z"
+  "updatedAt": "2026-12-05T01:11:36.828Z"
 }
