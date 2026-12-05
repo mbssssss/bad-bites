@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVM05IUmlVR1p3VkRsVGRHcEJORFZCT0dOc1kxRRAB",
+      "restaurant": "Baba Roma",
+      "area": "Ansam, Saadiyat Island",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Customer reports waiting over an hour for one coffee",
+      "topic": "wait",
+      "text": "Very bad service, over one hour wait for one coffee",
+      "author": "Sebastian Gutierrez",
+      "postedAt": "2026-12-05T08:43:15.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tVM05IUmlVR1p3VkRsVGRHcEJORFZCT0dOc1kxRRAB!2m1!1s0x0:0x6fee973e2d93accb!3m1!1s2@1:CAIQACodChtycF9oOkU3NHRiUGZwVDlTdGpBNDVBOGNsY1E%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T09:31:12.166Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsclJsZ3lSRkZ5VTJack1WSnZUMnRZVUdWVldrRRAB",
+      "restaurant": "Berenjak",
+      "area": "The House, Al Bateen",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner says high prices, tiny portions, and even barberries charged extra",
+      "topic": "price",
+      "text": "A Disappointing Experience – Berenjak Abu Dhabi\n\nI visited Berenjak Abu Dhabi with my wife for lunch, and unfortunately, the experience was far from what I had expected.\n\nWhat genuinely shocked me was the pricing compared to the portion sizes. The prices are exceptionally high, while the portions are extremely small. In some cases, you are served just one skewer per order, which makes the overall value for money very difficult to justify.\n\nHaving known Iranian cuisine and hospitality throughout my life, I have always associated it with generosity, warmth, and abundance. Sadly, none of these qualities were reflected in our experience at this restaurant.\n\nEven something as fundamental to Iranian dining as fresh bread and a cheese platter, which are traditionally offered as part of the hospitality in many Iranian restaurants, comes at an additional and surprisingly high cost here.\n\nWhat made the experience even more disappointing was when I simply asked the waiter for a small amount of Zereshk (barberries), only to discover later that even this small request had been added to the bill and charged.\n\nAs for the food itself, the taste was fairly ordinary. Perhaps the presentation is different or more contemporary, but presentation alone cannot compensate for the lack of generosity, portion size, and overall value.\n\nFor a restaurant charging these prices, I would expect much more in terms of food quality, hospitality, and the overall dining experience.\n\nUnfortunately, this was a disappointing lunch, and I certainly have no intention of revisiting.",
+      "author": "Abdallah Al Hamed",
+      "postedAt": "2026-12-05T08:39:23.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsclJsZ3lSRkZ5VTJack1WSnZUMnRZVUdWVldrRRAB!2m1!1s0x0:0x81cd9a34f4a6ade4!3m1!1s2@1:CAIQACodChtycF9oOllrRlgyRFFyU2ZrMVJvT2tYUGVVWkE%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T09:31:12.166Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25Sc2F6RTJkM1ZET1RORE1UWnJNVWN3ZG1kT2RrRRAB",
       "restaurant": "Berenjak",
       "area": "The House, Al Bateen",
@@ -1135,5 +1163,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:11:36.828Z"
+  "updatedAt": "2026-12-05T09:31:12.166Z"
 }
