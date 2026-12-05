@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaNk0yczVaV3RVYmtzNVJWUXRWWFJsVUVnM2MyYxAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 3,
+      "headline": "Diner says prices too high for portion size, one weekend meal",
+      "topic": "price",
+      "text": "جيد نوع ما ..\nفي الويكند عندهم وجبه واحده فقط\nالاسعار مبالغ فيها مقارنه بالكمية\n6/10",
+      "author": "سالم العمودي",
+      "postedAt": "2026-12-05T12:23:13.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaNk0yczVaV3RVYmtzNVJWUXRWWFJsVUVnM2MyYxAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOlZ6M2s5ZWtUbks5RVQtVXRlUEg3c2c%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-05T18:37:24.581Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2tVM05IUmlVR1p3VkRsVGRHcEJORFZCT0dOc1kxRRAB",
       "restaurant": "Baba Roma",
       "area": "Ansam, Saadiyat Island",
@@ -1163,5 +1177,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-05T09:31:12.166Z"
+  "updatedAt": "2026-12-05T18:37:24.581Z"
 }
