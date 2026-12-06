@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNNU1sUTVUMmhIVUdKYVlrMVBSblJzT1d4V1dGRRAB",
+      "restaurant": "Rowley's",
+      "area": "Yas Bay Waterfront, Yas Island",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner says only fatty wagyu offered, poor fries, dessert never came",
+      "topic": "food",
+      "text": "بصراحه من اسوء تجاربي مع مطاعم الستيكات و اجبرونا على وجبه وحده بطريقه غير مباشره انه ماعندهم غيرها صح أنا نملك الخيار لكن ترا نحن ياين من مكان بعيد و فوقها كانت مسكره الشوارع و ماعندهم إلا الواقيو ماخلصنا ناخذ نوع ثاني علما انه الواقيو بكبره دهن و في ناس ماتتحمل و السلطه كانت عاديه البطاط كان سئ للامانه و الحلى طلبنا سحبو علينا",
+      "author": "DUST",
+      "postedAt": "2026-12-06T21:17:27.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tNNU1sUTVUMmhIVUdKYVlrMVBSblJzT1d4V1dGRRAB!2m1!1s0x0:0x8307d168fa6fd008!3m1!1s2@1:CAIQACodChtycF9oOkM5MlQ5T2hHUGJaYk1PRnRsOWxWWFE%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-06T23:54:31.359Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2tadlZEVTVVVlF0Ukc0d2JsRm9jSHBoZG1SeU1FRRAB",
       "restaurant": "Berenjak",
       "area": "The House, Al Bateen",
@@ -1205,5 +1219,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:38:45.386Z"
+  "updatedAt": "2026-12-06T23:54:31.359Z"
 }
