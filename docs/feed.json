@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tadlZEVTVVVlF0Ukc0d2JsRm9jSHBoZG1SeU1FRRAB",
+      "restaurant": "Berenjak",
+      "area": "The House, Al Bateen",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner decries high prices, tiny portions and charge for barberries",
+      "topic": "price",
+      "text": "A Disappointing Experience – Berenjak Abu Dhabi\n\nI visited Berenjak Abu Dhabi with my wife for lunch, and unfortunately, the experience was far from what I had expected.\n\nWhat genuinely shocked me was the pricing compared to the portion sizes. The prices are exceptionally high, while the portions are extremely small. In some cases, you are served just one skewer per order, which makes the overall value for money very difficult to justify.\n\nHaving known Iranian cuisine and hospitality throughout my life, I have always associated it with generosity, warmth, and abundance. Sadly, none of these qualities were reflected in our experience at this restaurant.\n\nEven something as fundamental to Iranian dining as fresh bread and a cheese platter, which are traditionally offered as part of the hospitality in many Iranian restaurants, comes at an additional and surprisingly high cost here.\n\nWhat made the experience even more disappointing was when I simply asked the waiter for a small amount of Zereshk (barberries), only to discover later that even this small request had been added to the bill and charged.\n\nAs for the food itself, the taste was fairly ordinary. Perhaps the presentation is different or more contemporary, but presentation alone cannot compensate for the lack of generosity, portion size, and overall value.\n\nFor a restaurant charging these prices, I would expect much more in terms of food quality, hospitality, and the overall dining experience.\n\nUnfortunately, this was a disappointing lunch, and I certainly have no intention of revisiting.",
+      "author": "Abdallah Al Hamed",
+      "postedAt": "2026-12-06T15:38:56.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tadlZEVTVVVlF0Ukc0d2JsRm9jSHBoZG1SeU1FRRAB!2m1!1s0x0:0x81cd9a34f4a6ade4!3m1!1s2@1:CAIQACodChtycF9oOkZvVDU5UVQtRG4wblFocHphdmRyMEE%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-06T17:38:45.386Z"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2poVU4xbG5Zemt0U1ZKQlEwRmlOM2hmTTFOV1JHYxAB",
+      "restaurant": "EVA",
+      "area": "Mamsha Al Saadiyat",
+      "city": "Abu Dhabi",
+      "rating": 2,
+      "headline": "Diner says seafood tasted stale and souvlaki bland at 'Greek' spot",
+      "topic": "food",
+      "text": "MISLEADING MODERN GREEK\n\nThe positive:\n1. Kash- you raised the bar for this restaurant. Thank you for the genuine care, knowledge on what Greek cuisine really is and initiative.\n2.  Pleasant atmosphere.\n3. Some mezzo-they got right- modern Greek.\n\nThe less positive:\n1. If you want Greek/modern Greek cuisine, this is not the place.\n2. Seafood dishes, not fresh tasting- seafood orzo, the orzo itself flavorless topped with fishy tasting squirt and shrimps…just an example\n3.Chicken souvlaki- strange texture,  very bland…zero Greekness\n4. 18aed for a pita bread (not Greek pita) …don’t expect the usual complementary bread\n5. Very small portions for what you pay.\nThey will sure keep your waist and wallet small.\n6. I’ve raised observations  3-4 times, hygiene/ food quality and handling…not once the manager showed interest.\n7. Employees shoud remove their reviews-once more, misleading\nAdvice: stick to Ergon and Eat Greek",
+      "author": "Cristina Zohrob",
+      "postedAt": "2026-12-06T09:25:42.000Z",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poVU4xbG5Zemt0U1ZKQlEwRmlOM2hmTTFOV1JHYxAB!2m1!1s0x0:0xfcc0e8cda4fc5aa3!3m1!1s2@1:CAIQACodChtycF9oOjhUN1lnYzktSVJBQ0FiN3hfM1NWRGc%7C%7C?hl=en-GB",
+      "foundAt": "2026-12-06T17:38:45.386Z"
+    },
+    {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaNk0yczVaV3RVYmtzNVJWUXRWWFJsVUVnM2MyYxAB",
       "restaurant": "Rowley's",
       "area": "Yas Bay Waterfront, Yas Island",
@@ -1177,5 +1205,5 @@
       "foundAt": "2026-11-09T09:42:52.704Z"
     }
   ],
-  "updatedAt": "2026-12-06T08:31:33.829Z"
+  "updatedAt": "2026-12-06T17:38:45.386Z"
 }
